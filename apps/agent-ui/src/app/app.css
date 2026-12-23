@@ -1,0 +1,15 @@
+.shell {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+p {
+  color: #59636e;
+}
