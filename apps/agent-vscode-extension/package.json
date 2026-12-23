@@ -1,0 +1,32 @@
+{
+  "name": "codryne-agent",
+  "displayName": "Codryne Agent",
+  "description": "Minimalne rozszerzenie Agent UI dla VS Code.",
+  "version": "0.0.1",
+  "publisher": "codryne",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codryneAgent.open",
+        "title": "Codryne Agent: Otworz"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.95.0",
+    "typescript": "^5.7.0"
+  }
+}
